@@ -11,6 +11,12 @@
       "task": "Experiment Causal Generators",
       "date": "2026-12-20",
       "status": "active"
+    },
+    {
+      "id": "task-002",
+      "task": "Claude: Update Conference Status",
+      "date": "2026-12-22",
+      "status": "active"
     }
   ]
 }
